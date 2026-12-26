@@ -1,0 +1,11 @@
+/* 서울알림체·서울한강 등 다른 폰트를 쓰려면 이 폴더에 파일을 넣고 src만 바꾸면 된다. */
+@font-face {
+  font-family: "MD2Short";
+  src: url("Pretendard-Bold.woff2") format("woff2");
+  font-weight: 700;
+}
+@font-face {
+  font-family: "MD2Short";
+  src: url("Pretendard-Black.woff2") format("woff2");
+  font-weight: 900;
+}
